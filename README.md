@@ -58,7 +58,7 @@ L'extension accepte les fichiers CSV exportés depuis BDGest Online :
 
 ## Utilisation
 
-1. **Allez sur une page de petites annonces** Bedetheque (ex: https://www.bedetheque.com/ventes/search?RechVendeur=jim+mac+clure)
+1. **Allez sur une page de petites annonces** Bedetheque (ex: https://www.bedetheque.com/ventes/search?RechVendeur=vendeur)
 2. **Les BD de votre wishlist** seront automatiquement surlignées en jaune
 3. **L'emoji 💸** apparaîtra à côté des titres correspondants
 4. **Modifiez votre wishlist** à tout moment via l'interface popup
