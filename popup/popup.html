@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Surligne Wishlist</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Surligne Wishlist 💸</h2>
+
+        <div class="section about-section">
+            <p>Extension pour surligner automatiquement les BD de votre wishlist sur les pages de vente de Bedetheque.
+            </p>
+            <p class="credits">Icônes créées par <a href="https://www.flaticon.com/fr/auteurs/smashicons"
+                    target="_blank" rel="noopener">Smashicons</a> via <a href="https://www.flaticon.com/fr/"
+                    target="_blank" rel="noopener">Flaticon</a></p>
+            <p class="github-link"><a href="https://github.com/grams/SurligneWishlist" target="_blank" rel="noopener">🐙
+                    Voir le projet sur GitHub</a></p>
+        </div>
+
+        <div class="section">
+            <label for="csvFile">Fichier CSV de votre Wishlist :</label>
+            <input type="file" id="csvFile" accept=".csv" class="file-input" />
+            <small class="help-text">Sélectionnez le fichier CSV exporté depuis Bedetheque</small>
+        </div>
+
+        <div class="section">
+            <label for="wishlistPreview">Aperçu de votre Wishlist :</label>
+            <div id="wishlistPreview" class="wishlist-preview">
+                <p class="placeholder">Aucun fichier sélectionné</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <button id="save">Sauvegarder</button>
+            <button id="clear">Effacer</button>
+        </div>
+
+        <div class="status" id="status"></div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
